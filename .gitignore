@@ -1,0 +1,37 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+
+# Environment variables and secrets (NEVER commit these)
+.env
+.env.local
+.env.*.local
+
+# Common dependency and package folders
+node_modules/
+bower_components/
+venv/
+.venv/
+env/
+
+# Build and distribution outputs
+dist/
+build/
+out/
+bin/
+obj/
+
+# Editor and IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+
+.env
+backend/.env
+frontend/*/.env
